@@ -1,4 +1,4 @@
-# CEG 3120 – Final Exam Study Guide
+# Linux, Networking, Cloud Computing, and DevOps Study Guide
 
 > **Purpose:** Comprehensive review of Weeks 1–14 and Projects 1–7. Includes important terminology, commands, examples, configuration files, and troubleshooting.
 
