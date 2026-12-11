@@ -3042,49 +3042,5 @@ sudo iptables -L -n -v
 | `uses` vs. `run` | Executes a reusable action vs. runs a shell command |
 | Webhook Sender vs. Listener | Sends the event vs. receives the event |
 | Payload vs. Endpoint | Data being sent vs. URL receiving it |
-
 ---
 
-# 17. Things to Memorize Before the Final
-
-- [ ] SSH uses port 22.
-- [ ] HTTP uses port 80.
-- [ ] HTTPS uses port 443.
-- [ ] DNS commonly uses port 53.
-- [ ] Git uses version control.
-- [ ] GitHub hosts Git repositories.
-- [ ] Docker images create containers.
-- [ ] Containers share the host kernel.
-- [ ] `docker run` creates and starts a container.
-- [ ] `docker exec` executes a command inside a running container.
-- [ ] `docker stop` gracefully stops a container.
-- [ ] `FROM` defines a Dockerfile base image.
-- [ ] `COPY` copies files into an image.
-- [ ] `RUN` executes during image building.
-- [ ] `CMD` defines the default container startup command.
-- [ ] A VPC is an isolated AWS network.
-- [ ] A public subnet has a route to an Internet Gateway.
-- [ ] A private subnet does not have a direct route to an Internet Gateway.
-- [ ] Security Groups are stateful.
-- [ ] Network ACLs are stateless.
-- [ ] NAT Gateways provide outbound internet connectivity for private subnet resources.
-- [ ] Elastic IPs are static public IPv4 addresses.
-- [ ] AMI IDs are region-specific.
-- [ ] CloudFormation is Infrastructure as Code.
-- [ ] `systemctl` manages Linux services.
-- [ ] `journalctl` views system logs.
-- [ ] Reverse proxies represent backend servers.
-- [ ] Load balancers distribute traffic.
-- [ ] Layer 4 operates at the transport layer.
-- [ ] Layer 7 operates at the application layer.
-- [ ] Docker Compose manages multiple containers.
-- [ ] GitHub Actions automates workflows.
-- [ ] Git tags can trigger GitHub Actions.
-- [ ] Semantic versioning follows MAJOR.MINOR.PATCH.
-- [ ] Webhooks send HTTP requests when events occur.
-- [ ] HMAC helps verify webhook authenticity.
-- [ ] systemd can run a webhook listener as a background service.
-
----
-
-**End of CEG 3120 Final Exam Study Guide**
