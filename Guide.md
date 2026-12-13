@@ -1,6 +1,4 @@
-# Linux, Networking, Cloud Computing, and DevOps Study Guide
-
-> **Purpose:** Comprehensive review of Weeks 1–14 and Projects 1–7. Includes important terminology, commands, examples, configuration files, and troubleshooting.
+# Linux, Networking, Cloud Computing, and DevOps Guide
 
 ---
 
@@ -19,8 +17,7 @@
 11. [Monitoring and Docker Compose](#11-monitoring-and-docker-compose)
 12. [Continuous Integration – GitHub Actions](#12-continuous-integration--github-actions)
 13. [Continuous Deployment and Webhooks](#13-continuous-deployment-and-webhooks)
-14. [Projects 1–7 Review](#14-projects-17-review)
-15. [Important Command Cheat Sheet](#15-important-command-cheat-sheet)
+14. [Important Command Cheat Sheet](#15-important-command-cheat-sheet)
 
 ---
 
